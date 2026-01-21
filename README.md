@@ -1,0 +1,2 @@
+# deepseat
+your AI partner
